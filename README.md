@@ -1,5 +1,7 @@
 # Hybrid near-perfect numbers with exactly two prime factors
 
+**Author:** Ahmet Ertürk
+
 A complete classification, with a Lean 4 / Mathlib proof and written proofs (PDF).
 
 > Not peer reviewed. We do not know whether the result is new. The proofs and Lean code were produced largely with Claude (Anthropic); I chose the problem and directed the work.
