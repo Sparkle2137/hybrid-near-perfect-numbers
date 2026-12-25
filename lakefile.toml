@@ -1,0 +1,11 @@
+name = "hybrid_near_perfect_numbers"
+defaultTargets = ["HybridNearPerfect"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "v4.20.0"
+
+[[lean_lib]]
+name = "HybridNearPerfect"
+roots = ["HybridNearPerfect", "TwoPrimeHybrid"]
