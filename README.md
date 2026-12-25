@@ -1,6 +1,6 @@
 # Hybrid near-perfect numbers with exactly two prime factors
 
-**Author:** Ahmet Ertürk
+**Author:** Ahmet Ertürk, with Claude (Anthropic). **Contact:** ahmet.erturk@ug.bilkent.edu.tr
 
 A complete classification, with a Lean 4 / Mathlib proof and written proofs (PDF).
 
